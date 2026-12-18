@@ -1,0 +1,2 @@
+# palettleColors
+Color Generator
